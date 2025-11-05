@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Sample HTML document for parsing tests">
+  <meta name="keywords" content="HTML, parsing, test">
+  <meta name="author" content="Test User">
+  <title>HTML Parsing Test Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .highlight { color: red; font-weight: bold; }
+    #main { margin: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HTML Parsing Test</h1>
+    <nav>
+      <ul>
+        <li><a href="#section1">Section 1</a></li>
+        <li><a href="#section2">Section 2</a></li>
+        <li><a href="#form">Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="section1">
+      <h2>Section 1: Text Content</h2>
+      <p>This is a <strong>paragraph</strong> with some <em>emphasized text</em> and a 
+      <a href="https://example.com" target="_blank">link</a>.</p>
+
+      <p class="highlight">Here’s a paragraph with a <span>span element</span> inside it.</p>
+
+      <blockquote cite="https://example.org">
+        "This is a blockquote for testing nested elements."
+      </blockquote>
+
+      <pre>
+function helloWorld() {
+  console.log("Hello, world!");
+}
+      </pre>
+    </section>
+
+    <section id="section2">
+      <h2>Section 2: Lists and Tables</h2>
+      <ul>
+        <li>List item one</li>
+        <li>List item two</li>
+        <li>List item three</li>
+      </ul>
+
+      <ol>
+        <li>First</li>
+        <li>Second</li>
+        <li>Third</li>
+      </ol>
+
+      <table border="1">
+        <caption>Sample Table</caption>
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Value</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Alpha</td><td>10</td></tr>
+          <tr><td>2</td><td>Beta</td><td>20</td></tr>
+          <tr><td>3</td><td>Gamma</td><td>30</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="form">
+      <h2>Form Section</h2>
+      <form action="/submit" method="POST">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" value="testuser"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+          <option value="us">United States</option>
+          <option value="ca">Canada</option>
+          <option value="uk">United Kingdom</option>
+        </select><br><br>
+
+        <input type="checkbox" id="subscribe" name="subscribe" checked>
+        <label for="subscribe">Subscribe to newsletter</label><br><br>
+
+        <input type="submit" value="Submit">
+      </form>
+    </section>
+
+    <section id="media">
+      <h2>Images and Media</h2>
+      <img src="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=checklist" alt="Placeholder Image">
+      <video controls width="250">
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Parsing Test Page</p>
+  </footer>
+</body>
+</html>
